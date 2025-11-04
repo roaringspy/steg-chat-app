@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Stego-Chat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="session-container" class="session-active">
+        <div class="session-box">
+            <h1>Secure Stego-Chat</h1>
+            <p>Create a new session or join an existing one.</p>
+            <input type="text" id="session-id-input" placeholder="Enter Session ID to Join">
+            <button id="join-session-btn">Join Session</button>
+            <button id="create-session-btn">Create New Session</button>
+            <p class="session-id-display">Your New Session ID: <strong id="current-session-id">None</strong></p>
+        </div>
+    </div>
+
+    <div id="chat-container">
+        <div class="chat-header">
+            <h3>Secure Stego-Chat</h3>
+            <div class="session-info">
+                <span>Session: <strong id="chat-session-id">None</strong></span>
+                <div id="status-bar">Status: Disconnected</div>
+            </div>
+        </div>
+        
+        <div id="message-list">
+            </div>
+        
+        <div class="chat-input-area">
+            
+            <textarea id="message-input" placeholder="Type a secure message..."></textarea>
+            
+            <label for="image-input" class="image-upload-label" title="Add Carrier Image (PNG/BMP)">
+                📎
+                <input type="file" id="image-input" accept="image/png, image/bmp">
+            </label>
+            <div id="image-preview" class="image-preview-badge"></div>
+
+            <button id="send-btn" disabled>Send</button>
+        </div>
+    </div>
+    
+    <script src="js/debug-helper.js"></script>
+    <script src="js/crypto.js"></script>
+    <script src="js/steganography.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
